@@ -1,4 +1,4 @@
 ---
-title: 搜索
+title: search
 type: search
 ---

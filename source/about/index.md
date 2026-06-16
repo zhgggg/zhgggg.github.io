@@ -1,5 +1,5 @@
 ---
-title: 关于
+title: about
 layout: about
 ---
 EE&业余无线电爱好者
