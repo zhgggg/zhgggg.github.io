@@ -22,10 +22,11 @@ direction: ltr
 # navigation menu. Optionally, you can add translations for the 'Key' in
 # languages/*.yml
 nav:
-  home: /
-  about: /about/
-  articles: /archives/
-  projects: /projects/
+    home: /
+    archives: /archives/
+    categories: /categories/
+    search: /search/
+    about: /about/
 
 
 # 社交媒体账户链接。
