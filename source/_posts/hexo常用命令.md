@@ -1,7 +1,7 @@
 ---
 title: Hexo常用命令
 date: 2025-07-29 20:17:53
-categories:
+category:
   - 折腾点啥
 tags:
   - Hexo
