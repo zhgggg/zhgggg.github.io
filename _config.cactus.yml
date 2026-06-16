@@ -23,9 +23,10 @@ direction: ltr
 # languages/*.yml
 nav:
     home: /
-    archives: /archives/
-    categories: /categories/
+    articles: /articles/
+    category: /category/
     search: /search/
+    projects: /projects/
     about: /about/
 
 

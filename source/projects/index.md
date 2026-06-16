@@ -1,4 +1,4 @@
 ---
-title: project
-type: project
+title: projects
+type: projects
 ---
