@@ -1,0 +1,4 @@
+---
+title: articles
+type: articles
+---
