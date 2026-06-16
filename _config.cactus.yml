@@ -57,7 +57,7 @@ social_links:
 # 更多选项：https://hexo.io/docs/helpers.html#tagcloud
 # Customize the overview with displaying a tagcloud on the index page.
 # Options: https://hexo.io/docs/helpers.html#tagcloud
-tags_overview: true
+tags_overview: false
 
 # 自定义首页文章概览。
 # 选项说明：
