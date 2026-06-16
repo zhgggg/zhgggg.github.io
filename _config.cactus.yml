@@ -25,8 +25,8 @@ nav:
     home: /
     articles: /articles/
     category: /category/
-    search: /search/
     projects: /projects/
+    search: /search/
     about: /about/
 
 
