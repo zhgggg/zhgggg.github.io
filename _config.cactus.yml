@@ -1,0 +1,280 @@
+##############################################################################
+# 内容设置 / Content
+##############################################################################
+
+# 项目页面链接，用于展示所有项目的概览。
+# 可以是外部链接（如 GitHub 主页），也可以是网站内部的某个页面。
+# Link to a page that gives an overview of all your projects.
+# This can be an external link (e.g., to you GitHub profile) or to another
+# page within your website.
+projects_url: http://github.com/projects
+
+# 设置页面文字方向：LTR（从左到右）或 RTL（从右到左）。默认为 LTR。
+# 若设为 'rtl'，将自动加载 'vazir' 字体。
+# Set the page direction to RTL or LTR. dSefault is LTR. (if you set it 'rtl', the 'vazir' font will be loaded.)
+direction: ltr
+
+# 配置导航菜单。
+# 每对 '键名: 网址' 会在导航菜单中生成一个指向该网址的链接，显示名称为键名。
+# 你也可以在 languages/*.yml 中为键名添加多语言翻译。
+# Configure the navigation menu.
+# A pair 'Key: url' will result in a link to 'url' with the name 'Key' in the
+# navigation menu. Optionally, you can add translations for the 'Key' in
+# languages/*.yml
+nav:
+  home: /
+  about: /about/
+  articles: /archives/
+  projects: /projects/
+
+
+# 社交媒体账户链接。
+# 'icon' 键应对应 FontAwesome 图标名称
+# （参见 https://fontawesome.com/icons?d=gallery&s=brands）；
+# 唯一的例外是 'mail'。
+# 你可以通过 'label' 键为链接设置 title 属性；
+# 若未提供 'label'，则使用 'icon' 的值作为 title。
+# Links to your social media accounts.
+# The 'icon' keys should correspond to Fontawesome icon names
+# (see https://fontawesome.com/icons?d=gallery&s=brands);
+# only 'mail' is an exception.
+# You can optionally add a 'label' key to set the title attribute on the link.
+# 'icon' value will be used as title when 'label' is missing.
+social_links:
+    
+  -
+    icon: github
+    link: https://github.com/zhgggg
+  -
+    icon: mail
+    link: mailto:4496550@qq.com
+  -
+    icon: qq
+    link: qq:449660
+
+# 在首页显示标签云。
+# 更多选项：https://hexo.io/docs/helpers.html#tagcloud
+# Customize the overview with displaying a tagcloud on the index page.
+# Options: https://hexo.io/docs/helpers.html#tagcloud
+tags_overview: true
+
+# 自定义首页文章概览。
+# 选项说明：
+#   - show_all_posts: 是否显示全部文章。
+#   - post_count: 只显示最近 x 篇文章。
+#   - sort_updated: 按最后修改日期排序，而非创建日期。
+# Customize the overview with the most recent blog posts on the index page.
+# Options:
+#   - show_all_posts: whether to show all available posts.
+#   - post_count: whether to show only the x most recent posts.
+#   - sort_updated: sort posts by last modification date instead of creation date.
+posts_overview:
+  show_all_posts: false
+  post_count: 5
+  sort_updated: false
+
+# 自定义归档视图。
+# 选项说明：
+#   - sort_updated: 按最后修改日期排序，而非创建日期。
+# 注意：此选项不能与分页同时使用，因为分页插件会按创建日期排序。
+# Customize the archive view.
+# Options:
+#   - sort_updated: sort posts by last modification date instead of creation date.
+# Note: this does not work together with pagination, since the pagination
+# plugin will sort pages by date of creation.
+archive:
+  sort_updated: false
+
+# 自定义文章视图。
+# 选项说明：
+#   - show_updated: 显示最后修改日期。
+# Customize the article view.
+# Options:
+#   - show_updated: show the last modification date.
+post:
+  show_updated: false
+
+# 自定义版权年份。
+# 注意：若未提供 start_year/end_year，将使用当前年份。
+# Customize the copyright years
+# Note: if start_year/end_year not provided, will use current year.
+copyright:
+  start_year: 2025
+  end_year:
+
+# 自定义 404 页面。
+# 选项说明：
+#   - enabled: 是否启用 404 页面（404.html）。
+# Customize the 404 page
+# Options:
+#   - enabled: whether to enable the 404 page (404.html).
+error_404:
+  enabled: true
+  title: "404 Page Not Found"
+  description: "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable."
+
+
+##############################################################################
+# 外观设置 / Look and Feel
+##############################################################################
+
+# 自定义页头 Logo（仙人掌图标）。
+# 选项说明：
+#   - enabled: 是否显示（true）或隐藏（false）Logo。
+#   - width: Logo 宽度（像素）。
+#   - height: Logo 高度（像素）。
+#   - url: Logo 图片路径。
+#   - gravatar: 是否使用 Gravatar 头像作为 Logo。
+#   - grayout: 是否启用鼠标悬停时 Logo 变灰的效果。
+# Customize the logo (i.e., the cactus) in the header.
+# Options:
+#   - enabled: whether to show (true) or hide (false) the logo.
+#   - width: width of the logo in pixel units
+#   - height: height of the logo in pixel units
+#   - url: where the logo can be found
+#   - gravatar: whether to use your Gravatar as the logo
+#   - grayout: whether to enable a hover effect on the logo
+logo:
+  enabled: true
+  width: 50
+  height: 50
+  url: /img/zhg.png
+  gravatar: false
+  grayout: false
+
+# 自定义网站图标（Favicon）。
+# Cactus 支持三种最重要的图标类型：
+#   - desktop: 经典 favicon.ico 文件。
+#   - android: 192x192 的 PNG 文件。
+#   - apple: 180x180 的 PNG 文件。
+# 可使用 http://realfavicongenerator.net/ 在线生成。
+# 选项说明：
+#   - url: 图标文件路径。
+#   - gravatar: 是否使用 Gravatar 头像生成图标。
+# Customize the favicons.
+# Cactus supports a limited set of the three most important icons:
+#   - desktop: The classic favion.ico file.
+#   - android: A 192x192 PNG file.
+#   - apple:  A 180x180 PNG file.
+# These can be generated with http://realfavicongenerator.net/
+# Options:
+#   - url: where the icon can be found
+#   - gravatar: whether to create a favicon from your Gravatar
+favicon:
+  desktop:
+    url: /img/favicon.ico
+    gravatar: false
+  android:
+    url: /img/favicon-192x192.png
+    gravatar: false
+  apple:
+    url: /img/apple-touch-icon.png
+    gravatar: false
+
+# 代码高亮配色方案。
+# 有关所有可用配色方案，请参见 source/css/_highlight 目录。
+# 示例值：rainbow
+# Highlight color scheme for code blocks.
+# See source/css/_highlight for all available color schemes.
+# Example: rainbow
+# highlight: rainbow
+
+# 设置网站颜色主题。
+# 可选值：'dark'（暗色）、'light'（亮色）、'classic'（经典）、'white'（白色）。
+# 你也可以在 source/css/_colors 中添加自定义配色方案。
+# Set the color scheme.
+# Available color schemes are 'dark', 'light', 'classic' and 'white'.
+# Alternatively, add your own custom color scheme to source/css/_colors.
+colorscheme: classic
+
+# 页面最大宽度（rem 单位）。
+# Maximal width of the page in rem units.
+page_width: 48
+
+
+##############################################################################
+# 杂项设置 / Miscellaneous
+##############################################################################
+
+# 启用或禁用 RSS 订阅。
+# Enable or disable the RSS feed.
+rss: false
+
+# 将网页转换为 Open Graph 对象，用于社交分享预览（参见 http://ogp.me）。
+# Turn your web pages into graph objects (see http://ogp.me).
+open_graph:
+  fb_app_id:
+  fb_admins:
+  twitter_id:
+  google_plus:
+
+
+##############################################################################
+# 插件设置 / Plugins
+##############################################################################
+
+# 启用 MathJax 以支持 LaTeX 数学公式渲染。
+# Enable MathJax support for Latex
+mathjax:
+  enabled: true
+
+# 填入 Disqus 评论系统的 Shortname 以启用 Disqus 评论。
+# Fill in your Disqus Comments Shortname to enable Disqus comments.
+disqus:
+  enabled: false
+  shortname: cactus-1
+
+# 填入 Utterances 配置以启用 Utterances 评论（基于 GitHub Issues）。
+# Fill in your Utterances data to enable Utterances comments
+utterances:
+  enabled: false
+  repo: owner/githubrepo          # GitHub 仓库（格式：owner/repo）
+  issue_term: pathname            # Issue 关联方式
+  label: Comment                  # Issue 标签
+  theme: github-dark              # 评论组件主题
+
+# 填入 Google Analytics 跟踪 ID 以启用 Google 统计分析。
+# Fill in your Google Analytics tracking ID to enable Google Analytics.
+google_analytics:
+  enabled: false
+  id: UA-86660611-1
+
+# 填入百度统计分析跟踪 ID 以启用百度统计。
+# Fill in your Baidu Analytics tracking ID to enable Baidu Analytics.
+baidu_analytics:
+  enabled: false
+  id: 2e6da3c375c8a87f5b664cea6d4cb29c
+
+# 填入 Cloudflare Analytics 跟踪 ID 以启用 Cloudflare 统计分析。
+# Fill in your Cloudflare Analytics tracking ID to enable Cloudflare Analytics.
+cloudflare_analytics:
+  enabled: false
+  id: 0dabb6e21848405483a237e6a7b6ed04
+
+# 填入 Umami Analytics 跟踪 ID 以启用 Umami 自托管统计分析。
+# Fill in your Umami Analytics tracking ID to enable Umami Analytics.
+umami_analytics:
+  enabled: false
+  id: e77e68be-f6e4-4br3-9365-2b76b57cd571
+  host: https://analytics.domain.com       # Umami 服务地址
+  script_name: umami.js                    # 脚本文件名
+
+# 填入 Gravatar 邮箱或哈希值，用于生成网站 Logo 和/或 Favicon。
+# 生成哈希值命令：`$ echo -n "name@email.com" | md5`
+# Fill in your Gravatar email or hash if you want to use your gravatar as the
+# logo and/or favicons of your website.
+# To generate hash: `$ echo -n "name@email.com" | md5`.
+gravatar:
+  email: 4496550@qq.com
+  hash: d41d8cd98f00b204e9800998ecf8427e
+
+# CDN 加速：从 CDN 加载第三方库和样式，而非使用本地文件。
+# 启用后将显著提升页面加载速度。
+# Loads libraries and styles from CDN instead of relying on local files
+cdn:
+  enable: true
+  jquery: https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js
+  clipboard: https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.7/clipboard.min.js
+  font_awesome: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css
+  justified_gallery_css: https://cdnjs.cloudflare.com/ajax/libs/justifiedGallery/3.8.1/css/justifiedGallery.min.css
+  justified_gallery_js: https://cdnjs.cloudflare.com/ajax/libs/justifiedGallery/3.8.1/js/jquery.justifiedGallery.min.js
