@@ -104,6 +104,13 @@ copyright:
   start_year: 2025
   end_year:
 
+# ICP备案和公安备案信息
+beian:
+  icp: 陕ICP备2026015345号
+  icp_url: https://beian.miit.gov.cn/
+  gongan: 陕公网安备61019002004002号
+  gongan_url: https://beian.mps.gov.cn/#/query/webSearch?code=61019002004002
+
 # 自定义 404 页面。
 # 选项说明：
 #   - enabled: 是否启用 404 页面（404.html）。
@@ -200,7 +207,7 @@ page_width: 48
 
 # 启用或禁用 RSS 订阅。
 # Enable or disable the RSS feed.
-rss: false
+rss: true
 
 # 将网页转换为 Open Graph 对象，用于社交分享预览（参见 http://ogp.me）。
 # Turn your web pages into graph objects (see http://ogp.me).
