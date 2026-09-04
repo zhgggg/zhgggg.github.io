@@ -34,4 +34,4 @@ tags:
 ![BH9CQG老师在调试](https://bee-reg-ab.imagency.cn/mr/5650/26/462a4eb8cc3e72c50f772c33a9a648fe.jpg)
 ![天线](https://bee-reg-ab.imagency.cn/mr/5650/26/4b7e980e22db45924ba4513bc386215e.jpg)
 ![电台合影，但是897的电源线没拿](https://bee-reg-ab.imagency.cn/mr/5650/26/e0137f87783446ce1530d077362d2911.jpg)
-电台合影，但是897的电源线没拿
+电台合影，897的电源线没拿所以最后没用上
