@@ -240,7 +240,7 @@ utterances:
   repo: zhgggg/Comments          # GitHub 仓库（格式：owner/repo）
   issue_term: pathname            # Issue 关联方式
   label: Comment                  # Issue 标签
-  theme: github-dark              # 评论组件主题
+  theme: github-light              # 评论组件主题
 
 # 填入 Google Analytics 跟踪 ID 以启用 Google 统计分析。
 # Fill in your Google Analytics tracking ID to enable Google Analytics.
