@@ -236,8 +236,8 @@ disqus:
 # 填入 Utterances 配置以启用 Utterances 评论（基于 GitHub Issues）。
 # Fill in your Utterances data to enable Utterances comments
 utterances:
-  enabled: false
-  repo: owner/githubrepo          # GitHub 仓库（格式：owner/repo）
+  enabled: true
+  repo: zhgggg/Comments          # GitHub 仓库（格式：owner/repo）
   issue_term: pathname            # Issue 关联方式
   label: Comment                  # Issue 标签
   theme: github-dark              # 评论组件主题
