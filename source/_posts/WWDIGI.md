@@ -15,8 +15,8 @@ tags:
 这次比赛在校内室外进行，很遗憾由于电波观测站的干扰，无法在社团活动室进行比赛，但是室外也带了了更好的架设条件。
 
 本次比赛使用BH9CQG老师带来的三单元八木天线，我还是第一次参与架设这么大的天线，真是令人兴奋XD
-![架设过程](https://bee-reg-ab.imagency.cn/mr/5650/26/85f906bc3086e5aa311e4031336d2ae6.jpg)
-![天线和跳楼塔](https://bee-reg-ab.imagency.cn/mr/5650/26/ce0bbdf4ff9cd3f991332f439ef58af4.jpg)
+![架设过程](https://img.zhg213.xyz/i/my3tmwypdT-VGI.jpg)
+![天线和跳楼塔](https://img.zhg213.xyz/i/my3tnumrMyGCWK.jpg)
 
 
 电台使用ICOM 718和Yaesu FT-891，本来我还在为连续24h的电源供应发愁，没想到CQG老师还带来了一块1.8kWh的电池，应付比赛是绰绰有余，再次感谢BH9CQG老师的帮助~
@@ -32,7 +32,7 @@ tags:
 只能说现在社团之类的衰退是大趋势，放眼全校差不多都这样（当然除了动漫社），西电的氛围变成这样也不是一朝一夕改变的。只能说希望后继能维持住就好。
 
 最后再放几张图
-![BH9CQG老师在调试](https://bee-reg-ab.imagency.cn/mr/5650/26/462a4eb8cc3e72c50f772c33a9a648fe.jpg)
-![天线](https://bee-reg-ab.imagency.cn/mr/5650/26/4b7e980e22db45924ba4513bc386215e.jpg)
-![电台合影，但是897的电源线没拿](https://bee-reg-ab.imagency.cn/mr/5650/26/e0137f87783446ce1530d077362d2911.jpg)
+![BH9CQG老师在调试](https://img.zhg213.xyz/i/my3tphohZF-DFS.jpg)
+![天线](https://img.zhg213.xyz/i/my3tqjtjCE92Yb.jpg)
+![电台合影，但是897的电源线没拿](https://img.zhg213.xyz/i/my3tr5lkcKvCp7.jpg)
 电台合影，897的电源线没拿所以最后没用上
